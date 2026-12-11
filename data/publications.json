@@ -40,6 +40,16 @@
     "scholar_id": "2pDm_0UAAAAJ:qxL8FJ1GzNcC"
   },
   {
+    "title": "LLMs for Low-Resource Languages: A Survey",
+    "year": 2025,
+    "pub_date": "2025-12-20",
+    "citation_count": 5,
+    "venue": "Available at SSRN 6122026, 2025",
+    "author": "Naveed Unjum and Stephanie Evert and Kengatharaiyer Sarveswaran and Ruvan Weerasinghe and Nevidu Jayatilleke",
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6122026",
+    "scholar_id": "2pDm_0UAAAAJ:J_g5lzvAfSwC"
+  },
+  {
     "title": "SINHALEGAL: A Benchmark Corpus for Information Extraction and Analysis in Sinhala Legislative Texts",
     "year": 2026,
     "pub_date": "2026-03",
@@ -98,6 +108,16 @@
     "author": "Johan Nevin Sofalas and Dilushri Pavithra and Nevidu Jayatilleke and Ruvan Weerasinghe",
     "url": "https://aclanthology.org/2026.mwe-1.2/",
     "scholar_id": "2pDm_0UAAAAJ:QIV2ME_5wuYC"
+  },
+  {
+    "title": "HalluSination: A Multi-Task, Multi-Domain Sinhala Hallucination Benchmark",
+    "year": 2026,
+    "pub_date": "2026-12-06",
+    "citation_count": 0,
+    "venue": "arXiv preprint arXiv:2612.09668, 2026",
+    "author": "Madhushankha de Silva and Akindu Himan and Dineth Randula and Dilanka Heshan and Thimira Sahan and Nishan Kavinda and Nevidu Jayatilleke and Dasuni Rathnayaka and Nisansa de Silva",
+    "url": "https://arxiv.org/abs/2612.09668",
+    "scholar_id": "2pDm_0UAAAAJ:NaGl4SEjCO4C"
   },
   {
     "title": "Data-Driven Detection of Volatility Regimes and Sector-Level Asymmetry During Sovereign Default",
@@ -167,6 +187,6 @@
     "venue": "arXiv preprint arXiv:2606.29378, 2026",
     "author": "Avisha Dilhara and Nevidu Jayatilleke",
     "url": "https://arxiv.org/abs/2606.29378",
-    "scholar_id": "2pDm_0UAAAAJ:BqipwSGYUEgC"
+    "scholar_id": "2pDm_0UAAAAJ:RYcK_YlVTxYC"
   }
 ]
