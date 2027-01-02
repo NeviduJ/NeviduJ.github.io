@@ -20,6 +20,16 @@
     "scholar_id": "2pDm_0UAAAAJ:j3f4tGmQtD8C"
   },
   {
+    "title": "LLMs for Low-Resource Languages: A Survey",
+    "year": 2025,
+    "pub_date": "2025-12-20",
+    "citation_count": 6,
+    "venue": "Available at SSRN 6122026, 2025",
+    "author": "Naveed Unjum and Stephanie Evert and Kengatharaiyer Sarveswaran and Ruvan Weerasinghe and Nevidu Jayatilleke",
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6122026",
+    "scholar_id": "2pDm_0UAAAAJ:J_g5lzvAfSwC"
+  },
+  {
     "title": "A Hybrid Architecture with Efficient Fine Tuning for Abstractive Patent Document Summarization",
     "year": 2025,
     "pub_date": "2025-04-03",
@@ -40,16 +50,6 @@
     "scholar_id": "2pDm_0UAAAAJ:qxL8FJ1GzNcC"
   },
   {
-    "title": "LLMs for Low-Resource Languages: A Survey",
-    "year": 2025,
-    "pub_date": "2025-12-20",
-    "citation_count": 5,
-    "venue": "Available at SSRN 6122026, 2025",
-    "author": "Naveed Unjum and Stephanie Evert and Kengatharaiyer Sarveswaran and Ruvan Weerasinghe and Nevidu Jayatilleke",
-    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6122026",
-    "scholar_id": "2pDm_0UAAAAJ:J_g5lzvAfSwC"
-  },
-  {
     "title": "SINHALEGAL: A Benchmark Corpus for Information Extraction and Analysis in Sinhala Legislative Texts",
     "year": 2026,
     "pub_date": "2026-03",
@@ -58,6 +58,16 @@
     "author": "Minduli Lasandi and Nevidu Jayatilleke",
     "url": "https://aclanthology.org/2026.loreslm-1.11/",
     "scholar_id": "2pDm_0UAAAAJ:lSLTfruPkqcC"
+  },
+  {
+    "title": "SiPaKosa: A Comprehensive Corpus of Canonical and Classical Buddhist Texts in Sinhala and Pali",
+    "year": 2026,
+    "pub_date": "2026-05-16",
+    "citation_count": 2,
+    "venue": "Proceedings of the Second workshop on Challenges in Processing South Asian \u2026, 2026",
+    "author": "Ranidu Gurursinghe and Nevidu Jayatilleke",
+    "url": "https://aclanthology.org/2026.chipsal-1.8/",
+    "scholar_id": "2pDm_0UAAAAJ:e5wmG9Sq2KIC"
   },
   {
     "title": "Dynamics of Meaning: Towards the Evaluation of Diachronic Semantic Change in Sinhala",
@@ -78,16 +88,6 @@
     "author": "Vihindi Kotalawala and Nevidu Jayatilleke",
     "url": "https://aclanthology.org/2026.plurvallm-1.10/",
     "scholar_id": "2pDm_0UAAAAJ:blknAaTinKkC"
-  },
-  {
-    "title": "SiPaKosa: A Comprehensive Corpus of Canonical and Classical Buddhist Texts in Sinhala and Pali",
-    "year": 2026,
-    "pub_date": "2026-05-16",
-    "citation_count": 1,
-    "venue": "Proceedings of the Second workshop on Challenges in Processing South Asian \u2026, 2026",
-    "author": "Ranidu Gurursinghe and Nevidu Jayatilleke",
-    "url": "https://aclanthology.org/2026.chipsal-1.8/",
-    "scholar_id": "2pDm_0UAAAAJ:e5wmG9Sq2KIC"
   },
   {
     "title": "SiDiaC-v.2.0: Sinhala Diachronic Corpus Version 2.0",
